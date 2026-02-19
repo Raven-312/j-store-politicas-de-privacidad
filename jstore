@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Políticas de Privacidad – J Store</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #333; line-height: 1.7; }
+    h1 { color: #1a3a5c; font-size: 1.8rem; border-bottom: 2px solid #e05c5c; padding-bottom: 10px; }
+    h2 { color: #2e6da4; font-size: 1.1rem; margin-top: 24px; }
+    p, li { font-size: 0.95rem; }
+    ul { padding-left: 20px; }
+    .meta { color: #888; font-size: 0.85rem; margin-bottom: 30px; }
+    footer { margin-top: 40px; border-top: 1px solid #ddd; padding-top: 14px; font-size: 0.82rem; color: #999; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <h1>Políticas de Privacidad – J Store</h1>
+  <p class="meta">Última actualización: Febrero 2026 &nbsp;|&nbsp; Versión 1.0</p>
+
+  <p>J-Store es una aplicación de gestión comercial. Al usarla, aceptas las siguientes condiciones sobre el manejo de tu información.</p>
+
+  <h2>1. Información que se usa dentro de la app</h2>
+  <ul>
+    <li>Datos de acceso: usuario y rol (ej. Administrador).</li>
+    <li>Datos de pedidos, ventas e inventario registrados en la app.</li>
+    <li>Historial de operaciones y registros del sistema.</li>
+  </ul>
+
+  <h2>2. Uso de la información</h2>
+  <ul>
+    <li>Autenticar el acceso a los módulos: Nuevo Pedido, Ventas, Registro, Resumen del Día e Inventario.</li>
+    <li>Generar reportes y estadísticas del negocio.</li>
+    <li>Mantener un historial de operaciones para control interno.</li>
+  </ul>
+
+  <h2>3. Compartición de datos</h2>
+  <p>No compartimos, ni cedemos tu información a terceros, salvo requerimiento legal o soporte técnico bajo acuerdo de confidencialidad.</p>
+
+  <h2>4. Seguridad</h2>
+  <p>Aplicamos control de acceso por roles y cifrado de credenciales para proteger la información almacenada en el sistema.</p>
+
+  <h2>5. Derechos del usuario</h2>
+  <p>Puedes solicitar acceso, corrección o eliminación de tus datos contactando al Administrador del sistema.</p>
+
+  <h2>6. Cambios en esta política</h2>
+  <p>Podemos actualizar esta política en cualquier momento. El uso continuo de la app implica la aceptación de los cambios.</p>
+
+  <footer>
+    J Store &mdash; Aplicación de Gestión Comercial &mdash; Todos los derechos reservados &copy; 2026
+  </footer>
+
+</body>
+</html>
